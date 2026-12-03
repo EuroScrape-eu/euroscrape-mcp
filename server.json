@@ -3,7 +3,7 @@
   "name": "io.github.EuroScrape-eu/euroscrape-mcp",
   "title": "EuroScrape",
   "description": "European data tools for agents: flight, hotel, power prices, marketplaces, companies, open data.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "repository": {
     "url": "https://github.com/EuroScrape-eu/euroscrape-mcp",
     "source": "github"
@@ -12,9 +12,9 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/EuroScrape-eu/euroscrape-mcp/releases/download/v0.1.4/euroscrape-mcp.mcpb",
-      "version": "0.1.4",
-      "fileSha256": "01aa7dd00b8d1375d4098e90baa195f4b50c17688873a96ab10432cc5263ac34",
+      "identifier": "https://github.com/EuroScrape-eu/euroscrape-mcp/releases/download/v0.1.5/euroscrape-mcp.mcpb",
+      "version": "0.1.5",
+      "fileSha256": "bb1e91ceb94f574742664da3ef868dcbc74f356b0acd8b7a91d4d6551cb5fdc1",
       "transport": {
         "type": "stdio"
       },

@@ -42,8 +42,8 @@
  {
   "name": "search_flights",
   "actor": "euroscrape/google-flights-prices",
-  "title": "Flight Fares API: Google Flights Search & Deals 💰$0.10/1K",
-  "description": "Flight prices from Google Flights for a route and one or several departure dates: airlines, times, stops, price, and the typical price range of the route. Use numberOfDates with cheapestOnly to find the cheapest day to fly. Pay per result on your Apify account: run start $0.0005, flight delivered $0.0001.",
+  "title": "Flight Fares API: Google Flights Search & Deals",
+  "description": "Flight prices from Google Flights for a route and one or several departure dates: airlines, times, stops, price, and the typical price range of the route. Use numberOfDates with cheapestOnly to find the cheapest day to fly. Pay per result on your Apify account: run start $0.005, flight delivered $0.003.",
   "defaults": {
    "maxFlightsPerSearch": 5
   },
